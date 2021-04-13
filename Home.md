@@ -1,4 +1,4 @@
-Welcome to the doolhof-de-game-psp wiki!
+Welcome bij de doolhof-de-game-psp wiki!
 
 hier ga ik dingen toevoegen over het spel als ik er een keer zin in heb.
 
