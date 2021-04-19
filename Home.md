@@ -1,7 +1,6 @@
-Welcome bij de doolhof-de-game-psp wiki!
+# Welcome bij de doolhof-de-game-psp wiki!
 
-hier ga ik dingen toevoegen over het spel als ik er een keer zin in heb.
+hier vind je informatie over het super goede AAA spel voor de psp: doolhof, de game! ft ricardo psp.
 
-die dingen worden:
-- geschiedenis van doolhof, de game!
-- overzicht van de code en hoe het werkt
+inhoud
+-[geschiedenis doolhof, de game! ft. ricardo](https://github.com/robinbouma7/doolhof-de-game-psp/wiki/geschiedenis)
