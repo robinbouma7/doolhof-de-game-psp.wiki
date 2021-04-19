@@ -116,4 +116,10 @@ daarna alleen ongebruikte code i.v.m. performance
 
 ***
 
+makefile:
+
+dit is om het te bouwen, hoef je niet echt aan te passen, als je weet hoe het werkt kan je het wel doen.
+
+***
+
 hiernaast is als bestand nog gfx.cpp, die kan je negeren, die zorgt dat de graphics werken en aanpassingen verkrachten het waarschijnlijk.
