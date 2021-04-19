@@ -1,6 +1,6 @@
 # hoe werkt die onoverzichtelijke code nou eigenlijk?
 
-nou, dat is een goede vraag, soms weet k het ook niet. maar ik weet wel oe het ongeveer werkt.
+nou, dat is een goede vraag, soms weet ik het ook niet. maar ik weet wel hoe het ongeveer werkt.
 
 ***
 
