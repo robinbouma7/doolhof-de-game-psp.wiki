@@ -2,6 +2,8 @@
 
 nou, dat is een goede vraag, soms weet ik het ook niet. maar ik weet wel hoe het ongeveer werkt.
 
+(Van de commit: https://github.com/robinbouma7/doolhof-de-game-psp/commit/1d8c0af796279f980f3f0b4bc63016c625c2e673)
+
 ***
 
 
